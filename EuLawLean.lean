@@ -391,3 +391,5 @@ import EuLawLean.Social.WorkLifeBalance
 import EuLawLean.Social.WorkLifeBalanceTests
 import EuLawLean.Transport.SeaPassengers
 import EuLawLean.Transport.SeaPassengersTests
+import EuLawLean.Social.PregnantWorkers
+import EuLawLean.Social.PregnantWorkersTests
